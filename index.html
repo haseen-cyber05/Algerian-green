@@ -1,44 +1,37 @@
-يبدو أن مستودع Algerian-green في GitHub عاد فارغاً كما في الصورة؛ اضغط على الرابط الأزرق الصغير creating a new file (داخل المربع الأزرق الفاتح في منتصف الشاشة) لإضافة ملف index.html وحفظه نهائياً.
-عندما تفتح صفحة إنشاء الملف:
-1. اكتب في خانة اسم الملف في الأعلى: index.html
-2. انسخ الكود الموحد أدناه دفعة واحدة والصقه في مربع الكود الكبير:
-html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Algerian Green - الموسوعة النباتية الجزائرية</title>
-<style>
-:root { --primary: #1b5e20; --primary-light: #4c8c4a; --accent: #e8f5e9; --bg: #f4f7f4; --text: #1f2937; --muted: #6b7280; --card-bg: #ffffff; }
-* { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
-body { margin: 0; background: var(--bg); color: var(--text); padding-bottom: 40px; }
-header { background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: white; padding: 24px 16px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-header h1 { margin: 0 0 8px; font-size: 1.5rem; }
-header p { margin: 0; font-size: 0.9rem; opacity: 0.9; }
-.container { max-width: 900px; margin: 0 auto; padding: 16px; }
-.controls { background: var(--card-bg); padding: 16px; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-top: -20px; display: flex; flex-direction: column; gap: 12px; }
-input[type="text"] { width: 100%; padding: 12px 14px; border: 1px solid #d1d5db; border-radius: 10px; font-size: 1rem; outline: none; }
-input[type="text"]:focus { border-color: var(--primary); }
-.filters { display: flex; gap: 8px; flex-wrap: wrap; }
-.filter-btn { background: var(--accent); color: var(--primary); border: none; padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
-.filter-btn.active { background: var(--primary); color: white; }
-.stats { margin: 14px 4px; font-size: 0.9rem; color: var(--muted); font-weight: 600; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-.card { background: var(--card-bg); border-radius: 14px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border-right: 5px solid var(--primary); display: flex; flex-direction: column; justify-content: space-between; }
-.badge { display: inline-block; background: var(--accent); color: var(--primary); padding: 4px 10px; border-radius: 8px; font-size: 0.78rem; font-weight: 700; margin-bottom: 8px; }
-.card h2 { margin: 0 0 4px; font-size: 1.2rem; color: var(--primary); }
-.sci-name { font-style: italic; color: var(--muted); font-size: 0.85rem; margin-bottom: 12px; }
-.info-row { font-size: 0.9rem; margin-bottom: 6px; line-height: 1.5; }
-.info-row strong { color: #111827; }
-.details-btn { margin-top: 12px; width: 100%; padding: 10px; background: var(--primary); color: white; border: none; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
-.modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
-.modal.open { display: flex; }
-.modal-content { background: white; width: 100%; max-width: 600px; max-height: 88vh; overflow-y: auto; border-radius: 16px; padding: 20px; position: relative; }
-.close-btn { position: sticky; top: 0; float: left; background: #fee2e2; color: #b91c1c; border: none; width: 34px; height: 34px; border-radius: 50%; font-size: 1.1rem; font-weight: bold; cursor: pointer; }
-.section-box { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; margin-top: 12px; }
-.section-box h3 { margin: 0 0 8px; font-size: 1rem; color: var(--primary); }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Algerian Green - الموسوعة النباتية الجزائرية</title>
+  <style>
+    :root { --primary: #1b5e20; --primary-light: #4c8c4a; --accent: #e8f5e9; --bg: #f4f7f4; --text: #1f2937; --muted: #6b7280; --card: #fff; }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding-bottom: 40px; }
+    header { background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: #fff; padding: 24px 16px; text-align: center; border-radius: 0 0 20px 20px; }
+    header h1 { margin: 0 0 6px; font-size: 1.5rem; }
+    header p { margin: 0; font-size: 0.9rem; opacity: 0.9; }
+    .container { max-width: 900px; margin: 0 auto; padding: 16px; }
+    .controls { background: var(--card); padding: 16px; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-top: -20px; display: flex; flex-direction: column; gap: 12px; }
+    input { width: 100%; padding: 12px; border: 1px solid #d1d5db; border-radius: 10px; font-size: 1rem; outline: none; }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+    .filter-btn { background: var(--accent); color: var(--primary); border: none; padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .filter-btn.active { background: var(--primary); color: #fff; }
+    .stats { margin: 14px 4px; font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border-radius: 14px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border-right: 5px solid var(--primary); display: flex; flex-direction: column; justify-content: space-between; }
+    .badge { display: inline-block; background: var(--accent); color: var(--primary); padding: 4px 10px; border-radius: 8px; font-size: 0.78rem; font-weight: 700; margin-bottom: 8px; }
+    .card h2 { margin: 0 0 4px; font-size: 1.2rem; color: var(--primary); }
+    .sci { font-style: italic; color: var(--muted); font-size: 0.85rem; margin-bottom: 10px; }
+    .row { font-size: 0.9rem; margin-bottom: 6px; line-height: 1.5; }
+    .btn { margin-top: 12px; width: 100%; padding: 10px; background: var(--primary); color: #fff; border: none; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
+    .modal.open { display: flex; }
+    .modal-box { background: #fff; width: 100%; max-width: 600px; max-height: 88vh; overflow-y: auto; border-radius: 16px; padding: 20px; }
+    .close { float: left; background: #fee2e2; color: #b91c1c; border: none; width: 34px; height: 34px; border-radius: 50%; font-weight: bold; cursor: pointer; }
+    .sec { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; margin-top: 12px; }
+    .sec h3 { margin: 0 0 8px; font-size: 1rem; color: var(--primary); }
+  </style>
 </head>
 <body>
 <header>
@@ -47,58 +40,74 @@ input[type="text"]:focus { border-color: var(--primary); }
 </header>
 <div class="container">
   <div class="controls">
-    <input type="text" id="searchInput" placeholder="ابحث باسم الشجرة، النبتة، أو التربة (مثال: زيتون، صحراء، رملية)..." />
-    <div class="filters" id="regionFilters">
-      <button class="filter-btn active" data-region="الكل">الكل</button>
-      <button class="filter-btn" data-region="الساحل">الساحل</button>
-      <button class="filter-btn" data-region="الهضاب العليا">الهضاب العليا</button>
-      <button class="filter-btn" data-region="الصحراء">الصحراء والواحات</button>
-      <button class="filter-btn" data-region="الجبال">المناطق الجبلية</button>
+    <input type="text" id="q" placeholder="ابحث باسم الشجرة، النبتة، أو التربة (مثال: زيتون، صحراء)..." />
+    <div class="filters">
+      <button class="filter-btn active" data-r="الكل">الكل</button>
+      <button class="filter-btn" data-r="الساحل">الساحل</button>
+      <button class="filter-btn" data-r="الهضاب العليا">الهضاب العليا</button>
+      <button class="filter-btn" data-r="الصحراء">الصحراء والواحات</button>
+      <button class="filter-btn" data-r="الجبال">المناطق الجبلية</button>
     </div>
   </div>
-  <div class="stats" id="statsText">جاري التحميل...</div>
-  <div class="grid" id="plantsGrid"></div>
+  <div class="stats" id="stats">جاري تحميل الموسوعة...</div>
+  <div class="grid" id="grid"></div>
 </div>
-<div class="modal" id="plantModal"><div class="modal-content" id="modalBody"></div></div>
+<div class="modal" id="modal"><div class="modal-box" id="mbody"></div></div>
 <script>
-const plantsData = [
-  { id: "olive_chemlal", common_name: "الزيتون (صنف الشملال)", scientific_name: "Olea europaea", category: "شجرة مثمرة", regions: ["الساحل", "الهضاب العليا", "الجبال"], climate: "متوسطي إلى شبه جاف، يتحمل الجفاف والبرودة المعتدلة.", soil_type: "تربة كلسية، طينية خفيفة، جيدة الصرف.", seed_guide: { planting_season: "الخريف (أكتوبر - نوفمبر) أو بداية الربيع.", preparation: "كسر الغلاف الخشبي للنواة برفق ونقع البذرة في الماء لمدة 48 ساعة، أو التكاثر بالعقل الساقية.", depth_cm: 3 }, water_needs: "منخفضة إلى متوسطة (تقاوم العطش بعد السنة الثالثة).", environmental_benefits: "تثبيت التربة ومنع الانجراف، مقاومة التصحر، وعمر مديد يتجاوز مئات السنين." },
-  { id: "date_palm_deglet", common_name: "نخيل التمر (دقلة نور)", scientific_name: "Phoenix dactylifera", category: "شجرة مثمرة صحراوية", regions: ["الصحراء"], climate: "صحراوي حار وجاف صيفاً، يحتاج حرارة عالية وجفافاً لنضج الثمار.", soil_type: "تربة رملية عميقة، يتحمل الملوحة العالية.", seed_guide: { planting_season: "الربيع (مارس - أبريل) أو الخريف (سبتمبر - أكتوبر).", preparation: "غسل النواة جيداً ونقعها في ماء دافئ لمدة 5 أيام لتسريع الإنبات (يفضل الفسائل).", depth_cm: 4 }, water_needs: "عالية في الصيف ومنخفضة في الشتاء (ري عميق).", environmental_benefits: "خلق مناخ مصغر (الواحات) يحمي المحاصيل الأخرى من الرياح الرملية والحرارة." },
-  { id: "argan_tree", common_name: "شجرة الأركان", scientific_name: "Argania spinosa", category: "شجرة برية واقتصادية نادرة", regions: ["الصحراء", "الهضاب العليا"], climate: "جاف إلى شبه جاف، يتحمل درجات حرارة تصل إلى 50 مئوية.", soil_type: "تربة فقيرة، حجرية أو رملية، لا تتحمل ركود المياه.", seed_guide: { planting_season: "نهاية الشتاء وبداية الربيع (فبراير - مارس).", preparation: "نقع البذور في ماء فاتر لمدة 4 أيام مع تغيير الماء يومياً لتليين القشرة الصلبة.", depth_cm: 3 }, water_needs: "منخفضة جداً (جذورها تمتد لأكثر من 30 متراً للبحث عن المياه الجوفية).", environmental_benefits: "خط دفاع أول ضد زحف الرمال والتصحر، وإنتاج زيت الأركان عالي القيمة." },
-  { id: "aleppo_pine", common_name: "الصنوبر الحلبي", scientific_name: "Pinus halepensis", category: "شجرة غابية دائمة الخضرة", regions: ["الساحل", "الهضاب العليا", "الجبال"], climate: "متوسطي وشبه جاف، شديد التحمل للجفاف والرياح.", soil_type: "يتأقلم مع معظم أنواع التربة خاصة الكلسية والفقيرة.", seed_guide: { planting_season: "الخريف (نوفمبر - ديسمبر).", preparation: "نقع البذور في الماء البارد لمدة 24 ساعة قبل الزراعة في أكياس المشتل.", depth_cm: 1.5 }, water_needs: "منخفضة جداً (يعتمد على الأمطار الموسمية).", environmental_benefits: "العمود الفقري لمشاريع التشجير والسد الأخضر، تنقية الهواء، وتوفير الظل." },
-  { id: "rosemary_iklil", common_name: "إكليل الجبل (اليزير)", scientific_name: "Salvia rosmarinus", category: "نبات عطري وطبي", regions: ["الساحل", "الهضاب العليا", "الجبال"], climate: "متوسطي إلى شبه جاف، يتحمل البرودة والجفاف.", soil_type: "تربة خفيفة، رملية أو كلسية جيدة التصريف.", seed_guide: { planting_season: "الربيع (مارس - أبريل) أو الخريف (أكتوبر).", preparation: "تبريد البذور في الثلاجة لأسبوعين قبل الزراعة لرفع نسبة الإنبات، أو التكاثر بالعقل.", depth_cm: 0.5 }, water_needs: "منخفضة (الري الزائد يسبب تعفن الجذور).", environmental_benefits: "جذب النحل وإنتاج عسل عالي الجودة، تثبيت المنحدرات، واستخدامات طبية وعطرية." },
-  { id: "carob_tree", common_name: "شجرة الخروب", scientific_name: "Ceratonia siliqua", category: "شجرة غابية ومثمرة", regions: ["الساحل", "الجبال"], climate: "متوسطي دافئ، مقاوم ممتاز للجفاف وحرائق الغابات.", soil_type: "تربة كلسية وصخرية فقيرة، لا يناسبها الصقيع الشديد.", seed_guide: { planting_season: "الربيع (مارس - أبريل).", preparation: "نقع البذور الصلبة في ماء ساخن (غير مغلي) لمدة 24 ساعة حتى تنتفخ قبل غرسها.", depth_cm: 2 }, water_needs: "منخفضة جداً بعد السنة الثانية من الغرس.", environmental_benefits: "حماية التربة من التعرية، مقاومة الحرائق، وقيمة اقتصادية عالية لقرون الخروب." }
-];
-let currentRegion = "الكل";
-const grid = document.getElementById("plantsGrid"), searchInput = document.getElementById("searchInput"), statsText = document.getElementById("statsText"), modal = document.getElementById("plantModal"), modalBody = document.getElementById("modalBody");
-function renderPlants() {
-  const q = searchInput.value.trim().toLowerCase();
-  const filtered = plantsData.filter(p => (currentRegion === "الكل" || p.regions.includes(currentRegion)) && (p.common_name.toLowerCase().includes(q) || p.scientific_name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || p.soil_type.toLowerCase().includes(q) || p.regions.join(" ").toLowerCase().includes(q)));
-  statsText.textContent = `عدد الأصناف المعروضة: ${filtered.length}`;
-  grid.innerHTML = filtered.length ? "" : `<p style="grid-column:1/-1;text-align:center;color:#6b7280;">لا توجد نتائج مطابقة لبحثك حالياً.</p>`;
-  filtered.forEach(p => {
-    const card = document.createElement("div"); card.className = "card";
-    card.innerHTML = `<div><span class="badge">${p.category}</span><h2>${p.common_name}</h2><div class="sci-name">${p.scientific_name}</div><div class="info-row"><strong>📍 المناطق المناسبة:</strong> ${p.regions.join("، ")}</div><div class="info-row"><strong>🌱 موسم البذرة:</strong> ${p.seed_guide.planting_season}</div><div class="info-row"><strong>💧 حاجة المياه:</strong> ${p.water_needs}</div></div><button class="details-btn" onclick="openDetails('${p.id}')">عرض بطاقة البذرة والرعاية الكاملة</button>`;
-    grid.appendChild(card);
+  let plants = [], region = "الكل";
+  const grid = document.getElementById("grid"), q = document.getElementById("q"), stats = document.getElementById("stats"), modal = document.getElementById("modal"), mbody = document.getElementById("mbody");
+
+  fetch("plants.json")
+    .then(res => res.json())
+    .then(data => { plants = data; render(); })
+    .catch(() => { stats.textContent = "تعذر تحميل ملف البيانات plants.json"; });
+
+  function render() {
+    const s = q.value.trim().toLowerCase();
+    const list = plants.filter(p => (region === "الكل" || p.regions.includes(region)) && JSON.stringify(p).toLowerCase().includes(s));
+    stats.textContent = `عدد الأصناف المعروضة: ${list.length}`;
+    grid.innerHTML = list.length ? list.map(p => `
+      <div class="card">
+        <div>
+          <span class="badge">${p.category}</span>
+          <h2>${p.common_name}</h2>
+          <div class="sci">${p.scientific_name}</div>
+          <div class="row"><strong>📍 المناطق:</strong> ${p.regions.join("، ")}</div>
+          <div class="row"><strong>🌱 البذرة:</strong> ${p.seed_guide.planting_season}</div>
+          <div class="row"><strong>💧 المياه:</strong> ${p.water_needs}</div>
+        </div>
+        <button class="btn" onclick="show('${p.id}')">عرض بطاقة البذرة والرعاية</button>
+      </div>`).join("") : `<p style="text-align:center;grid-column:1/-1;">لا توجد نتائج مطابقة.</p>`;
+  }
+
+  function show(id) {
+    const p = plants.find(x => x.id === id);
+    mbody.innerHTML = `
+      <button class="close" onclick="modal.classList.remove('open')">✕</button>
+      <span class="badge">${p.category}</span>
+      <h2 style="margin:4px 0;color:#1b5e20;">${p.common_name}</h2>
+      <div class="sci">${p.scientific_name}</div>
+      <div class="sec"><h3>🌱 دليل البذرة والإنبات</h3>
+        <div class="row"><strong>موسم الزراعة:</strong> ${p.seed_guide.planting_season}</div>
+        <div class="row"><strong>تحضير البذرة:</strong> ${p.seed_guide.preparation}</div>
+        <div class="row"><strong>عمق الغرس:</strong> ${p.seed_guide.depth_cm} سم</div>
+      </div>
+      <div class="sec"><h3>🌍 البيئة والمناخ</h3>
+        <div class="row"><strong>المناطق:</strong> ${p.regions.join("، ")}</div>
+        <div class="row"><strong>المناخ:</strong> ${p.climate}</div>
+        <div class="row"><strong>التربة:</strong> ${p.soil_type}</div>
+        <div class="row"><strong>الري:</strong> ${p.water_needs}</div>
+      </div>
+      <div class="sec"><h3>♻️ الفوائد البيئية</h3><div class="row">${p.environmental_benefits}</div></div>`;
+    modal.classList.add("open");
+  }
+
+  modal.onclick = e => { if (e.target === modal) modal.classList.remove("open"); };
+  q.oninput = render;
+  document.querySelectorAll(".filter-btn").forEach(b => b.onclick = () => {
+    document.querySelectorAll(".filter-btn").forEach(x => x.classList.remove("active"));
+    b.classList.add("active"); region = b.dataset.r; render();
   });
-}
-function openDetails(id) {
-  const p = plantsData.find(x => x.id === id); if (!p) return;
-يُرجى استخدام الرمز البرمجي بحذر.
-modalBody.innerHTML = <button class="close-btn" onclick="closeModal()">✕</button><span class="badge">${p.category}</span><h2 style="margin:4px 0;color:#1b5e20;">${p.common_name}</h2><div class="sci-name">${p.scientific_name}</div><div class="section-box"><h3>🌱 دليل البذرة والإنبات</h3><div class="info-row"><strong>موسم الزراعة:</strong> ${p.seed_guide.planting_season}</div><div class="info-row"><strong>تحضير البذرة:</strong> ${p.seed_guide.preparation}</div><div class="info-row"><strong>عمق الغرس:</strong> ${p.seed_guide.depth_cm} سم</div></div><div class="section-box"><h3>🌍 البيئة والمناخ المناسب</h3><div class="info-row"><strong>المناطق الجغرافية:</strong> ${p.regions.join("، ")}</div><div class="info-row"><strong>المناخ المفضل:</strong> ${p.climate}</div><div class="info-row"><strong>نوع التربة:</strong> ${p.soil_type}</div><div class="info-row"><strong>الاحتياج المائي:</strong> ${p.water_needs}</div></div><div class="section-box"><h3>♻️ الفوائد البيئية والاقتصادية</h3><div class="info-row">${p.environmental_benefits}</div></div>;
-modal.classList.add("open");
-}
-function closeModal() { modal.classList.remove("open"); }
-modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
-searchInput.addEventListener("input", renderPlants);
-document.querySelectorAll(".filter-btn").forEach(btn => btn.addEventListener("click", () => { document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active")); btn.classList.add("active"); currentRegion = btn.getAttribute("data-region"); renderPlants(); }));
-renderPlants();
-
-
-
-3. اضغط على الزر الأخضر **Commit changes...** مرتين لحفظ الملف.
-4. انتقل بعدها لتبويب **Render** -> `+ Create new service` -> `Static Site` -> اختر `Algerian-green` -> اكتب `.` في **Publish Directory** واضغط **Deploy Static Site**.
-
-<FollowUp>
-أرسل لقطة شاشة بمجرد حفظ الملف أو فتح صفحة الإعدادات في **Render** لأتابع معك إطلاق الرابط!
-</FollowUp>
+</script>
+</body>
+</html>
